@@ -4,7 +4,7 @@ This is the overview of how a user goes from starting to apply to arriving at th
  - Typeform:
 TODO After setting up EAG London
  - EAG Spreadsheet:
-Now your data is in the giant EA Global application spreadsheet. This is less of a spreadsheet and more of a mini-custom webapp. We take advantage of the data validation (https://support.google.com/docs/answer/186103) option in google sheets to create the dropdowns you see. These dropdowns are key to the sheet being stable enough to give to users, without forcing them to type exact phrases. Conditional formatting makes it easy to see at a glance which applicants have been accepted / reviewed and which still need attention.
+Now your data is in the giant EA Global application spreadsheet. This is less of a spreadsheet and more of a mini-custom webapp. We take advantage of the [data validation](https://support.google.com/docs/answer/186103) option in google sheets to create the dropdowns you see. These dropdowns are key to the sheet being stable enough to give to users, without forcing them to type exact phrases. Conditional formatting makes it easy to see at a glance which applicants have been accepted / reviewed and which still need attention.
  - Decision:
 Julia or someone she trusts reviews the spreadsheet and makes an admission decision. When she's ready to pull the trigger, she sets the "Confirm Email" column to match the decision (double confirmation, yay!). We'll say she likes you and you've been admitted, so she sets it to "Send Accept email". This column is watched by Zapier and triggers a zap.
  - Zapier:
