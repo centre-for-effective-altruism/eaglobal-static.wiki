@@ -38,7 +38,7 @@ Don't create the zaps in your own home folder.  Create a folder in the CEA space
 #### Lists
 Create a new list here (https://us8.admin.mailchimp.com/lists/new-list/).  Katie Glass has historically been the "From name", hello@eaglobal.org is the "From email address".  Reuse a "remind people how they singed up to your list" from EAG SF. Dunno if you need to Enable GDPR fields.
 #### Automation Campaigns
-You want a create new campaign, and select automated and custom, or use this link (https://us8.admin.mailchimp.com/campaigns/#/create-campaign/explore/emailCampaign:custom).   Once you choose your list, you'll be sent to the creation wizard page.  First edit the trigger.  Change the trigger to be List management > Sign up. On the next page select delay: immediately and select "Trigger when subscribers are imported."
+You want a create new campaign, and select automated and custom, or use [this link](https://us8.admin.mailchimp.com/campaigns/#/create-campaign/explore/emailCampaign:custom).   Once you choose your list, you'll be sent to the creation wizard page.  First edit the trigger.  Change the trigger to be List management > Sign up. On the next page select delay: immediately and select "Trigger when subscribers are imported."
 Now click design your email. I trust you to choose a good subject etc on the Email Information page. Select Saved templates > Very Plain Text + CEA Footer as your template.  Edit your message and you're good!
 ### General setup notes
 Test users are your friends. If you don't know about the thing where you can write your email as jp+test-1@centreforeffectivealtruism.org, it's the best.
