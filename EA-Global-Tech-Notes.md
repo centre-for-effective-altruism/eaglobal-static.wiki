@@ -1,8 +1,8 @@
 How the backend magic works for EA Global. Answer: lots of Zapier glue and a goddamn monster of a spreadsheet. I recommend you read the whole Application Story regardless of what you're working on, and then focus on the how-to of your specific piece.
 ## EA Global Application Story
-This is the overview of how a user goes from starting to apply to arriving at the conference.
+This is the overview of how a user (you!) goes from starting to apply to arriving at the conference.
  - Typeform:
-TODO After setting up EAG London
+You find a typeform from wherever you get your EA news. You fill out the typeform with all your hopes and dreams. Typeform pings Zapier ([zap here](https://zapier.com/app/editor/33201621/nodes/33202356/overview)), which takes the data, cleans it and puts it in a spreadsheet. We never look at the typeform responses on their site.
  - EAG Spreadsheet:
 Now your data is in the giant EA Global application spreadsheet. This is less of a spreadsheet and more of a mini-custom webapp. We take advantage of the [data validation](https://support.google.com/docs/answer/186103) option in google sheets to create the dropdowns you see. These dropdowns are key to the sheet being stable enough to give to users, without forcing them to type exact phrases. Conditional formatting makes it easy to see at a glance which applicants have been accepted / reviewed and which still need attention.
  - Decision:
@@ -42,4 +42,3 @@ You want a create new campaign, and select automated and custom, or use [this li
 Now click design your email. I trust you to choose a good subject etc on the Email Information page. Select Saved templates > Very Plain Text + CEA Footer as your template.  Edit your message and you're good!
 ### General setup notes
 Test users are your friends. If you don't know about the thing where you can write your email as jp+test-1@centreforeffectivealtruism.org, it's the best.
-
